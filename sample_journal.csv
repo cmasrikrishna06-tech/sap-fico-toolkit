@@ -1,0 +1,7 @@
+document,account,dc,amount
+1001,Office expense,D,5000.00
+1001,Vendor payable,C,5000.00
+1002,Customer receivable,D,12000.00
+1002,Sales revenue,C,12000.00
+1003,Depreciation expense,D,2500.00
+1003,Accumulated depreciation,C,2400.00
